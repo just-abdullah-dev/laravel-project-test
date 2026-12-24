@@ -42,9 +42,50 @@
         }
         dt { color: #78716c; }
         dd { margin: 0; }
+        .hostcry-tag {
+            position: fixed;
+            top: 0;
+            right: 1.75rem;
+            z-index: 5;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .hostcry-tag::before {
+            content: "";
+            width: 1px;
+            height: 1.35rem;
+            background: #9a3412;
+        }
+        .hostcry-tag span {
+            padding: 0.55rem 0.75rem 0.7rem;
+            background: #1c1917;
+            color: #f6f3ee;
+            font-family: ui-sans-serif, system-ui, sans-serif;
+            font-size: 0.68rem;
+            font-weight: 600;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            border-radius: 0 0 12px 12px;
+            box-shadow: 0 10px 22px rgba(28, 25, 23, 0.14);
+        }
+        .hostcry-tag em {
+            font-family: Georgia, "Times New Roman", serif;
+            font-style: italic;
+            font-weight: 500;
+            letter-spacing: 0;
+            text-transform: none;
+            color: #fdba74;
+        }
+        @media (max-width: 640px) {
+            .hostcry-tag { right: 0.85rem; }
+            .hostcry-tag::before { height: 0.85rem; }
+        }
     </style>
 </head>
 <body>
+    <p class="hostcry-tag"><span>Host<em>Cry</em></span></p>
     <main>
         <p class="mark">Hostcry Apps</p>
         <h1>Laravel is running.</h1>
