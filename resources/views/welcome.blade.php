@@ -88,7 +88,7 @@
     <p class="hostcry-tag"><span>Host<em>Cry</em></span></p>
     <main>
         <p class="mark">Hostcry Apps</p>
-        <h1>Laravel is running.</h1>
+        <h1>Laravel is running AFTER PR.</h1>
         <p>This page is a basic Laravel app. If you can see it on your Hostcry URL, Laravel can be deployed on the beta platform.</p>
         <dl>
             <dt>Laravel</dt>
